@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "sector": "Technology",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.534Z"
+  },
+  {
+    "id": 2,
+    "name": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "sector": "Technology",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.536Z"
+  },
+  {
+    "id": 3,
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/feed/",
+    "sector": "AI",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.536Z"
+  },
+  {
+    "id": 4,
+    "name": "CNBC Finance",
+    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+    "sector": "Finance",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.537Z"
+  },
+  {
+    "id": 5,
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "sector": "Crypto",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.537Z"
+  },
+  {
+    "id": 6,
+    "name": "BBC Business",
+    "url": "http://feeds.bbci.co.uk/news/business/rss.xml",
+    "sector": "Business",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.538Z"
+  },
+  {
+    "id": 7,
+    "name": "Hacker News",
+    "url": "https://hnrss.org/frontpage",
+    "sector": "Startups",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.538Z"
+  },
+  {
+    "id": 8,
+    "name": "BBC World",
+    "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+    "sector": "Global",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.539Z"
+  },
+  {
+    "id": 9,
+    "name": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "sector": "Technology",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.540Z"
+  },
+  {
+    "id": 10,
+    "name": "Wired",
+    "url": "https://www.wired.com/feed/rss",
+    "sector": "Technology",
+    "active": 1,
+    "created_at": "2026-02-21T05:57:17.541Z"
+  }
+]

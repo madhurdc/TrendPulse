@@ -1,0 +1,28 @@
+.bookmarks-header {
+    margin-bottom: 24px;
+}
+
+.bookmarks-header h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.bookmarks-count {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-top: 4px;
+}
+
+.bookmarks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding-bottom: 48px;
+}
+
+@media (max-width: 768px) {
+    .bookmarks-grid {
+        grid-template-columns: 1fr;
+    }
+}
